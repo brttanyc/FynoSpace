@@ -1,0 +1,34 @@
+.faq-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+}
+
+.faq-question {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.faq-question .icon {
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+}
+
+.faq-question h3 {
+  font-size: 18px;
+  color: #bf9264;
+  margin: 0;
+}
+
+.faq-answer {
+  margin-left: 30px;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-top: 10px;
+}

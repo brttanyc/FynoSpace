@@ -1,0 +1,50 @@
+.container1 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.container1 .card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 40px 25px;
+  max-width: 350px;
+  text-align: center;
+  margin-left: 50px;
+  justify-content: space-evenly;
+}
+
+.container1 .icon-wrapper {
+  background-color: #bf9264;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container1 .icon-wrapper img {
+  width: 30px;
+  height: 30px;
+}
+
+.container1 h3 {
+  font-size: 20px;
+  color: #0b2c44;
+  margin-bottom: 15px;
+}
+
+.container1 p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-left: -10px;
+}
+
+.container1 .card {
+  z-index: -1914;
+}

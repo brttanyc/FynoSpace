@@ -1,0 +1,182 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* NavBar */
+
+#navbar {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #333;
+  display: flex;
+  background-color: #bf9264;
+  justify-content: space-around;
+  color: rgb(0, 0, 0);
+  box-shadow: 0 0 5px black;
+  padding: 10px;
+}
+
+#navbar a {
+  color: rgb(29, 28, 28);
+  text-decoration: none;
+  font-family: "outfit";
+  font-size: 0.9em;
+  margin-top: 20px;
+  /* display: flex; */
+  list-style: none;
+  width: 100%;
+  justify-content: space-evenly;
+}
+
+#navbar a:hover {
+  /* background-color: #ddd; */
+  color: rgb(82, 82, 82);
+}
+
+#navbar a.active {
+  /* background-color: #04aa6d; */
+  color: white;
+}
+
+#navbar .dot {
+  color: #6f826a;
+}
+
+#navbar h1 {
+  margin-top: 6px;
+  font-family: DM Sans;
+  font-weight: 760;
+  color: white;
+  margin-left: -150px;
+  padding-right: 100px;
+}
+
+#navbar .active:hover {
+  color: rgb(82, 82, 82);
+}
+
+/* Hero */
+
+.hero img {
+  margin-top: 30px;
+  width: 100%;
+  height: 350px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+/* Slider */
+.containers {
+  padding: 2rem;
+}
+
+.slider-wrapper {
+  position: relative;
+  /* max-width: 48rem; */
+  margin: 0 auto;
+}
+
+.slider {
+  display: flex;
+  /* aspect-ratio: 16/ 9; */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  box-shadow: 0 1, 5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+}
+
+.slider img {
+  flex: 1 0 100%;
+  scroll-snap-align: start;
+  /* scrollbar-width: none; */
+  object-fit: cover;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.slider-nav {
+  display: flex;
+  column-gap: 1rem;
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.slider-nav a {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.75;
+  transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover {
+  opacity: 1;
+}
+
+/* Product */
+
+.promo {
+  font-family: Montserrat;
+  font-weight: bold;
+  color: rgb(184, 130, 159);
+}
+
+.skincare-name,
+.cosmetic-name,
+.bodycare-name {
+  font-family: Raleway;
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 5px;
+  background-color: rgb(216, 173, 196);
+}
+
+.skincare,
+.cosmetic,
+.bodycare {
+  border: 1px solid #000;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px #000;
+  padding: 15px;
+}
+
+.product-name {
+  font-family: DM Serif Display;
+  font-size: xx-large;
+}
+
+.foto img {
+  width: 200px;
+  border: 1px solid #000;
+  border-radius: 20%;
+  /* box-shadow: 5px 2px 15px #000; */
+}
+
+h5 {
+  text-decoration: line-through;
+}
+
+.coret {
+  color: #ff0000;
+}
+
+/* Footer */
+
+.footer {
+  padding-left: 20px;
+}
